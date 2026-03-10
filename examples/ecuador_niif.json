@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {"label": "Ingresos Operativos", "color": "#90EE90", "group": "Ingresos"},
+    {"label": "Costo de Ventas", "color": "#FF9999", "group": "Costos"},
+    {"label": "Gastos Administrativos", "color": "#FFCC99", "group": "Gastos"},
+    {"label": "Gastos Financieros", "color": "#FF66B2", "group": "Gastos"},
+    {"label": "Utilidad Neta", "color": "#FFD700", "group": "Resultado"},
+    {"label": "Activos Corrientes", "color": "#99CCFF", "group": "Balance"},
+    {"label": "Pasivos Corrientes", "color": "#FF99CC", "group": "Balance"},
+    {"label": "Patrimonio", "color": "#90EE90", "group": "Balance"}
+  ],
+  "links": [
+    {"source": "Ingresos Operativos", "target": "Costo de Ventas", "value": 450000},
+    {"source": "Ingresos Operativos", "target": "Gastos Administrativos", "value": 150000},
+    {"source": "Ingresos Operativos", "target": "Gastos Financieros", "value": 50000},
+    {"source": "Costo de Ventas", "target": "Utilidad Neta", "value": 200000},
+    {"source": "Gastos Administrativos", "target": "Utilidad Neta", "value": 100000},
+    {"source": "Gastos Financieros", "target": "Utilidad Neta", "value": 50000},
+    {"source": "Activos Corrientes", "target": "Pasivos Corrientes", "value": 300000},
+    {"source": "Activos Corrientes", "target": "Patrimonio", "value": 400000}
+  ]
+}

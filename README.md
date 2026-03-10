@@ -1,37 +1,28 @@
-# NewOpenSankey 🔗
+# NewOpenSankey
 
-Interactive Financial Sankey Diagram Generator built with Streamlit + Plotly.
+Dual-country financial Sankey diagram visualization tool supporting both US Yahoo Finance data and Ecuadorian company financial data (NIIF-compliant).
 
 ## Features
-- **Data Input**: Load examples (finance/energy), upload JSON/CSV, or manual entry.
-- **Live Editor**: Tabs for nodes/links with data_editor—add/edit/delete in real-time.
-- **Preview**: Drag/zoom Plotly Sankey with hover details, custom colors/groups.
-- **Customizations**: Light/dark theme, node colors/labels.
-- **Exports**: PNG/SVG (Kaleido), HTML embed, JSON data.
-- **Responsive**: Wide layout, session-persistent changes.
 
-## Quick Start
+- US Mode: Fetch live financial data from Yahoo Finance for any ticker symbol
+- Ecuador Mode: View True Flavor S.A. and Supermaxi/Corp Favorita financial data
+- Income statement Sankey flow visualization
+- Multiple themes and color palettes
+- KPI metrics with YoY comparison
+- Export to HTML, PNG, SVG
+
+## Running Locally
+
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run sankey_app.py
 ```
 
-## Data Format (JSON)
-```json
-{
-  \"nodes\": [{\"label\": \"Revenue\", \"color\": \"#90EE90\", \"group\": \"Income\"}],
-  \"links\": [{\"source\": \"Revenue\", \"target\": \"Expenses\", \"value\": 100}]
-}
-```
+## Data Sources
 
-## Examples
-- `examples/finance.json`: Revenue → Costs → Profit flows.
-- `examples/energy.json`: Sources → Consumption.
+- US: Yahoo Finance (yfinance)
+- Ecuador: Superintendencia de Companias - NIIF-compliant Financial Statements
 
-## Dependencies
-See `requirements.txt`. Kaleido for static exports (works on Mac/Windows/Linux).
+## License
 
-## Customization
-Edit `.streamlit/config.toml` for themes. Add more examples or extend app.py.
-
-Pro-level tool for finance viz—budgets, P&L, investments. Enjoy! 🦞
+MIT
