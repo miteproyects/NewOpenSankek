@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"label": "Revenue", "color": "#90EE90"},
+    {"label": "Marketing", "color": "#FF9999"},
+    {"label": "Product Dev", "color": "#99CCFF"},
+    {"label": "Salaries", "color": "#FFCC99"},
+    {"label": "Profit", "color": "#FFD700"}
+  ],
+  "links": [
+    {"source": "Revenue", "target": "Marketing", "value": 30},
+    {"source": "Revenue", "target": "Product Dev", "value": 40},
+    {"source": "Revenue", "target": "Salaries", "value": 20},
+    {"source": "Marketing", "target": "Profit", "value": 25},
+    {"source": "Product Dev", "target": "Profit", "value": 35},
+    {"source": "Salaries", "target": "Profit", "value": 15}
+  ]
+}

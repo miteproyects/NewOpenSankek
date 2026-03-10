@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"label": "Coal", "color": "#8B4513"},
+    {"label": "Gas", "color": "#4169E1"},
+    {"label": "Nuclear", "color": "#FF4500"},
+    {"label": "Renewables", "color": "#32CD32"},
+    {"label": "Electricity", "color": "#FFFF00"},
+    {"label": "Industry", "color": "#A52A2A"},
+    {"label": "Transport", "color": "#DAA520"},
+    {"label": "Residential", "color": "#9370DB"}
+  ],
+  "links": [
+    {"source": "Coal", "target": "Electricity", "value": 25},
+    {"source": "Gas", "target": "Electricity", "value": 30},
+    {"source": "Nuclear", "target": "Electricity", "value": 15},
+    {"source": "Renewables", "target": "Electricity", "value": 30},
+    {"source": "Electricity", "target": "Industry", "value": 40},
+    {"source": "Electricity", "target": "Transport", "value": 25},
+    {"source": "Electricity", "target": "Residential", "value": 35}
+  ]
+}
